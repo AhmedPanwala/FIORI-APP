@@ -1,0 +1,9 @@
+<mvc:View controllerName="com.demo.b70sapui5.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page2" title="I am view1">
+   <content>
+   <Button text="GO to second view" press="onPress"></Button>
+   </content>
+    </Page>
+</mvc:View>

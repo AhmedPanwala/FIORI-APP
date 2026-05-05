@@ -1,0 +1,22 @@
+<mvc:View controllerName="com.demo.b70sapui5.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="I am view2" showNavButton="true" navButtonPress="onPressBack">
+   <content>
+   <Text text="Welcome to SAPUI5" id="idTxtWelcome" textAlign="Center" width="100%" class="sapMH2FontSize"></Text>
+   <!-- <Button text="Go to first view" press="onPress"></Button> -->
+   <Label text="Enter your name"  required="true"></Label>
+   <Input width="20%" value="Ahmed" id="idIpName"></Input>
+    <Button text="submit" type="Emphasized" id="btncolor" class="sapUiTinyMarginBegin" press="onsubmit"></Button>
+  
+   </content>
+
+   <footer>
+   <Bar >
+   <contentRight>
+<Button text="Go to 1st page" press="onPressBack" ></Button>
+   </contentRight>
+   </Bar>
+   </footer>
+    </Page>
+</mvc:View>
